@@ -7,10 +7,10 @@
 ## Infos
 
 ### Membres du groupe
-- *Étudiant 1 — Nom à compléter*  
-- *Étudiant 2 — Nom à compléter*  
-- *Étudiant 3 — Nom à compléter*  
-- *Étudiant 4 — Nom à compléter*
+- *Étudiant 1 — Scherlippens Ethan*  
+- *Étudiant 2 — Colard Manon*  
+- *Étudiant 3 — Desbeek Lucas*  
+- *Étudiant 4 — Mostin-Vanderplanck Kylian*
 
 ### Sujet du groupe
 > *Décrire brièvement le sujet du projet.*
