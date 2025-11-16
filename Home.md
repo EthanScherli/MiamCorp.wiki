@@ -44,7 +44,8 @@
 ### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
 
 #### 2.1 Diagrammes de classes
-*(++) Les diagrammes UML sont corrects et répondent au besoin.*
+<img width="1242" height="509" alt="image" src="https://github.com/user-attachments/assets/4f310a7d-3570-4704-a63b-7de2025d05fe" />
+
 
 #### 2.2 EPIC / User stories
 *(+) L’application est découpée en EPIC et User Stories.*
