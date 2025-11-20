@@ -104,4 +104,4 @@
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : [20/11/2025]*
