@@ -10,6 +10,10 @@ J'ai réalisé la première version du cahier des charges qui a par la suite ét
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
 J'ai fait la classe réservation.
+Cela permettra aux utilisateurs de créer leur réservation. On y a ajouter une méthode pour pouvoir supprimer une réservation une fois sa date dépassée.
+
+<img width="322" height="401" alt="image" src="https://github.com/user-attachments/assets/ede7903b-3297-4588-8750-e20ea854d5b2" />
+
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 3. Séance 1 — Base OO
