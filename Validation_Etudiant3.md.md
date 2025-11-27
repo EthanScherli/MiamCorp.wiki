@@ -10,9 +10,13 @@
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
-*Quelles parties du cahier des charges avez-vous rédigées ?*  
+*Quelles parties du cahier des charges avez-vous rédigées ?* 
+   
+Manon Colard et moi même, nous sommes occupés de rédiger l'intégralité du cahier des charges à l'aide du client qui nous a aidé à comprendre ce dont il avait besoin point par point. Manon s'est occupé de rédiger en amont le cahier des charges et ensuite je suis repassé dessus pour corriger et rajouter les manques a ce dernier.
+
 *Les avez-vous relues, complétées et corrigées ?*  
-*(Contenu et qualité suffisants.)*
+
+Nous avons prévue de le faire mais cela n'as pas encore été effectuer 
 
 ---
 
@@ -22,7 +26,10 @@
 
 <img width="1267" height="543" alt="image" src="https://github.com/user-attachments/assets/3a63d038-de92-4319-9d6e-e1004bfe1bc5" />
 
+Nous constatons qu'il y a 4 classes (Utilisateurs, Main, Application, Réservation). Je me suis occupé d'imaginer la classe Utilisateur, la classe Main  ainsi que la Classe Application. 
+### La classe Utilisateur : 
 
+#### Permettra de créer les user qui pourront se connecter à l'application, c'est pour cela que cette dernière ne possède aucune méthode elle n'en a pas besoin.  
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
