@@ -24,12 +24,20 @@ Nous avons prévue de le faire mais cela n'as pas encore été effectuer
 
 ### 2. Séance 1 — Diagramme UML
 
+Nous constatons qu'il y a 4 classes (Utilisateurs, Main, Application, Réservation). Je me suis occupé d'imaginer la classe Utilisateur, la classe Main  ainsi que la Classe Application. 
 <img width="1267" height="543" alt="image" src="https://github.com/user-attachments/assets/3a63d038-de92-4319-9d6e-e1004bfe1bc5" />
 
-Nous constatons qu'il y a 4 classes (Utilisateurs, Main, Application, Réservation). Je me suis occupé d'imaginer la classe Utilisateur, la classe Main  ainsi que la Classe Application. 
 ### La classe Utilisateur : 
 
-#### Permettra de créer les user qui pourront se connecter à l'application, c'est pour cela que cette dernière ne possède aucune méthode elle n'en a pas besoin.  
+#### Permettra de créer les user qui pourront se connecter à l'application, c'est pour cela que cette dernière ne possède aucune méthode elle n'en a pas besoin.
+
+### La classe Main: 
+
+#### Il s'agit entre guillemets du sas de connexion/création des comptes pour pouvoir aller sur l'application.
+
+### La classe Application: 
+
+#### Il s'agit de la classe qui gère le plus de choses, grâce à ses différentes méthodes, elle permet entre autre de rajouter/modifier/supprimer des réservation mais également d'afficher toutes ces dernières pour l'admin. Enfin elle peut déconnecter l'utilisateur en cours de réservation.
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
