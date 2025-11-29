@@ -18,7 +18,7 @@ Cela permettra aux utilisateurs de créer leur réservation. On y a ajouter une 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
-→ Ajouter le lien GitHub correspondant.
+→ https://github.com/EthanScherli/MiamCorp/blob/main/Reservations.py 
 
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
