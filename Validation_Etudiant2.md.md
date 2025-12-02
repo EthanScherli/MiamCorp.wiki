@@ -21,7 +21,7 @@ Cela permettra aux utilisateurs de créer leur réservation. On y a ajouter une 
 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
 
-J'ai créé la classe utilisateurs.
+J'ai créé la classe réservations.
 → https://github.com/EthanScherli/MiamCorp/blob/main/Reservations.py 
 
 ### 4. Séance 2 — @property
