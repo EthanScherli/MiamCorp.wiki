@@ -30,7 +30,7 @@ J'ai créé la classe utilisateurs.
 J'ai créé la base de donnée qui va nous être utile afin d'enregistrer les informations des utilisateurs, des réservations et des tables disponibles du restaurant.
 pour cela j'ai utilisé Sqlite via le programme VSCode.
 
-→ Ajouter le lien GitHub correspondant.
+→ https://github.com/EthanScherli/MiamCorp/blob/main/Gaston_db.sqlite 
 
 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
