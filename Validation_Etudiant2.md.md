@@ -3,12 +3,14 @@
 Colard Manon
 
 ## Rédiger un cahier des charges fonctionnel
-### 1. Séance 1 — Cahier des charges
+### 1. Séance 1 — Cahier des chargesµ
+
 J'ai interrogé le client pour comprendre ces besoins. 
 J'ai réalisé la première version du cahier des charges qui a par la suite été évalué et amélioré par un de mes collègues. 
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
+
 J'ai fait la classe réservation.
 Cela permettra aux utilisateurs de créer leur réservation. On y a ajouter une méthode pour pouvoir supprimer une réservation une fois sa date dépassée.
 
@@ -18,10 +20,16 @@ Cela permettra aux utilisateurs de créer leur réservation. On y a ajouter une 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
+
+J'ai créé la classe utilisateurs.
 → https://github.com/EthanScherli/MiamCorp/blob/main/Reservations.py 
 
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
+
+J'ai créé la base de donnée qui va nous être utile afin d'enregistrer les informations des utilisateurs, des réservations et des tables disponibles du restaurant.
+pour cela j'ai utilisé Sqlite via le programme VSCode.
+
 → Ajouter le lien GitHub correspondant.
 
 5. Séance 2 — Containers
