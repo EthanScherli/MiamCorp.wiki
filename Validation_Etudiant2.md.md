@@ -27,11 +27,6 @@ J'ai créé la classe réservations.
 ### 4. Séance 2 — @property
 @property : utilisation des getters et setters.
 
-J'ai créé la base de donnée qui va nous être utile afin d'enregistrer les informations des utilisateurs, des réservations et des tables disponibles du restaurant.
-pour cela j'ai utilisé Sqlite via le programme VSCode.
-
-→ https://github.com/EthanScherli/MiamCorp/blob/main/Gaston_db.sqlite 
-
 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 → Ajouter le lien GitHub correspondant.
@@ -49,6 +44,14 @@ Utilisation d’au moins trois fonctionnalités parmi :
 * générateurs (hors property)
 * décorateurs
 → Ajouter trois liens GitHub correspondant.
+
+### 8. Séance 2 -- extra
+
+J'ai créé la base de donnée qui va nous être utile afin d'enregistrer les informations des utilisateurs, des réservations et des tables disponibles du restaurant.
+pour cela j'ai utilisé Sqlite via le programme VSCode.
+
+→ https://github.com/EthanScherli/MiamCorp/blob/main/Gaston_db.sqlite 
+
 
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
