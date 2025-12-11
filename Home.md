@@ -74,6 +74,8 @@
 #### 3.6 Interface GUI
 *(+++) Programme Python interactif avec interface graphique claire et ergonomique.*
 
+--> https://github.com/EthanScherli/MiamCorp/blob/main/interface.py 
+
 #### 3.7 Fichiers
 *(++) Manipulation de fichiers.*
 
