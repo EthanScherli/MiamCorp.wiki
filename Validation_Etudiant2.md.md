@@ -29,10 +29,21 @@ J'ai créé la classe réservations.
 
 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
-→ Ajouter le lien GitHub correspondant.
+
+J'ai créé la base de donnée qui va nous être utile afin d'enregistrer les informations des utilisateurs, des réservations et des tables disponibles du restaurant.
+pour cela j'ai utilisé Sqlite via le programme VSCode.
+
+→ https://github.com/EthanScherli/MiamCorp/blob/main/Gaston_db.sqlite 
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
+
+J'ai fait l'interface graphique de notre application.
+Pour cela, j'ai utilisé tkinter via vscode.
+Le chef Gaston Gourmet nous a fait part de sa volonté d'avoir une interface chaleureuse et gourmande. 
+Afin que les client puissent avoir une meilleure idée de la table qu'ils choisissent, on a opté pour faire le choix de table via un schéma.
+Les tables déja réservées a l'heure prévue se mettent en rouge afin de pas avoir de doubles réservations.
+
 → Ajouter le lien GitHub correspondant.
 
 ### 7. Séance 2 — Avancé
@@ -45,12 +56,6 @@ Utilisation d’au moins trois fonctionnalités parmi :
 * décorateurs
 → Ajouter trois liens GitHub correspondant.
 
-### 8. Séance 2 -- extra
-
-J'ai créé la base de donnée qui va nous être utile afin d'enregistrer les informations des utilisateurs, des réservations et des tables disponibles du restaurant.
-pour cela j'ai utilisé Sqlite via le programme VSCode.
-
-→ https://github.com/EthanScherli/MiamCorp/blob/main/Gaston_db.sqlite 
 
 
 ## Valider le code produit
