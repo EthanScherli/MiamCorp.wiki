@@ -33,30 +33,20 @@ Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 J'ai créé la base de donnée qui va nous être utile afin d'enregistrer les informations des utilisateurs, des réservations et des tables disponibles du restaurant.
 pour cela j'ai utilisé Sqlite via le programme VSCode.
 
+<img width="271" height="530" alt="image" src="https://github.com/user-attachments/assets/f266202c-c681-42a7-a3a6-3fe37ca4889b" />
+
+<img width="695" height="228" alt="image" src="https://github.com/user-attachments/assets/4e4dc569-a962-44d7-87d6-66e9ea2eba88" />
+
+<img width="526" height="488" alt="image" src="https://github.com/user-attachments/assets/5ae360e3-4197-4edd-a67f-5fa9bf805b6c" />
+
+<img width="682" height="368" alt="image" src="https://github.com/user-attachments/assets/8ac54f07-91a8-4da1-a615-a92b04049c54" />
+
+
 → https://github.com/EthanScherli/MiamCorp/blob/main/Gaston_db.sqlite 
 
 ### 6. Séance 2 — Exception
 Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
 
-J'ai fait l'interface graphique de notre application.
-Pour cela, j'ai utilisé tkinter via vscode.
-Le chef Gaston Gourmet nous a fait part de sa volonté d'avoir une interface chaleureuse et gourmande qui fait penser à l'ambiance de son restaurant. 
-
-<img width="469" height="430" alt="image" src="https://github.com/user-attachments/assets/f51874f9-0535-4641-86e2-90a626a4fe68" />
-
-
-Afin que les client puissent avoir une meilleure idée de la table qu'ils choisissent, on a opté pour faire le choix de table via un schéma.
-Les tables déja réservées a l'heure prévue se mettent en rouge afin de pas avoir de doubles réservations.
-
-<img width="1171" height="865" alt="image" src="https://github.com/user-attachments/assets/fbd31001-5765-44a5-8f6c-d176a97ff42d" />
-
---> discussion avec le chef afin de comprendre la disposition de son restaurent.
-
-<img width="746" height="363" alt="image" src="https://github.com/user-attachments/assets/3b95b9a7-49f5-4f6a-a650-839010e10faa" />
-
---> plan utilisé pour permettre aux clients de choisir leur table.
-
-→ https://github.com/EthanScherli/MiamCorp/blob/main/interface.py 
 
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
@@ -78,6 +68,26 @@ Deux tests unitaires pertinents.
 Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
 Expliquer votre apport dans le projet :
+
+J'ai fait l'interface graphique de notre application.
+Pour cela, j'ai utilisé tkinter via vscode.
+Le chef Gaston Gourmet nous a fait part de sa volonté d'avoir une interface chaleureuse et gourmande qui fait penser à l'ambiance de son restaurant. 
+
+<img width="469" height="430" alt="image" src="https://github.com/user-attachments/assets/f51874f9-0535-4641-86e2-90a626a4fe68" />
+
+
+Afin que les client puissent avoir une meilleure idée de la table qu'ils choisissent, on a opté pour faire le choix de table via un schéma.
+Les tables déja réservées a l'heure prévue se mettent en rouge afin de pas avoir de doubles réservations.
+
+<img width="1171" height="865" alt="image" src="https://github.com/user-attachments/assets/fbd31001-5765-44a5-8f6c-d176a97ff42d" />
+
+--> discussion avec le chef afin de comprendre la disposition de son restaurent.
+
+<img width="746" height="363" alt="image" src="https://github.com/user-attachments/assets/3b95b9a7-49f5-4f6a-a650-839010e10faa" />
+
+--> plan utilisé pour permettre aux clients de choisir leur table.
+
+→ https://github.com/EthanScherli/MiamCorp/blob/main/interface.py 
 
 en pratique
 dans l’organisation
