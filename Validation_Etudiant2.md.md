@@ -36,7 +36,7 @@ pour cela j'ai utilisé Sqlite via le programme VSCode.
 <img width="2360" height="1640" alt="image" src="https://github.com/user-attachments/assets/c9eca01c-0d28-4923-b040-57b5159765d1" />
 
 
-<img width="271" height="530" alt="image" src="https://github.com/user-attachments/assets/f266202c-c681-42a7-a3a6-3fe37ca4889b" />
+<img width="271" height="330" alt="image" src="https://github.com/user-attachments/assets/f266202c-c681-42a7-a3a6-3fe37ca4889b" />
 
 <img width="695" height="228" alt="image" src="https://github.com/user-attachments/assets/4e4dc569-a962-44d7-87d6-66e9ea2eba88" />
 
