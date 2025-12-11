@@ -44,6 +44,14 @@ Le chef Gaston Gourmet nous a fait part de sa volonté d'avoir une interface cha
 Afin que les client puissent avoir une meilleure idée de la table qu'ils choisissent, on a opté pour faire le choix de table via un schéma.
 Les tables déja réservées a l'heure prévue se mettent en rouge afin de pas avoir de doubles réservations.
 
+<img width="1171" height="865" alt="image" src="https://github.com/user-attachments/assets/fbd31001-5765-44a5-8f6c-d176a97ff42d" />
+
+--> discussion avec le chef afin de comprendre la disposition de son restaurent.
+
+<img width="746" height="363" alt="image" src="https://github.com/user-attachments/assets/3b95b9a7-49f5-4f6a-a650-839010e10faa" />
+
+--> plan utilisé pour permettre aux clients de choisir leur table.
+
 → https://github.com/EthanScherli/MiamCorp/blob/main/interface.py 
 
 ### 7. Séance 2 — Avancé
