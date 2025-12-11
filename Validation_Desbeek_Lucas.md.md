@@ -44,28 +44,39 @@ Il s'agit de la classe qui gère le plus de choses, grâce à ses différentes m
 
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
+<img width="306" height="73" alt="image" src="https://github.com/user-attachments/assets/23815b4b-477a-4c18-be27-6638d8ece1ea" />
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+<img width="244" height="151" alt="image" src="https://github.com/user-attachments/assets/43004fea-91c0-40f2-9a02-03ba8277acfd" />
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+<img width="217" height="25" alt="image" src="https://github.com/user-attachments/assets/1eaccab9-bfa8-4d4f-b1c3-3b142d08f6c9" />
+
+<img width="280" height="166" alt="image" src="https://github.com/user-attachments/assets/363631e9-ac3e-414c-9e3a-22096a2275e5" />
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+
+<img width="665" height="292" alt="image" src="https://github.com/user-attachments/assets/fc573d4f-edb4-4c48-8ed1-288662b06c58" />
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
-- *expressions régulières*  
-- *filtres et maps*  
-- *fonctions lambda*  
-- *générateurs (hors property)*  
-- *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+
+<img width="665" height="468" alt="image" src="https://github.com/user-attachments/assets/f3b3d43e-714a-4b05-a350-f6cda20e63a7" />
+
+- Sur l'image ci-dessus nous y voyons l'utilisation d'un décorateur @staticmethod. Ce dernier permet de créer une fonction sans self car elle à un lien direct avec cette classe mais n'as pas besoin d'accéder à l'objet en question.
+
+<img width="316" height="196" alt="image" src="https://github.com/user-attachments/assets/3b4a8da3-8d03-4364-892b-99fd9f26074e" />
+
+- Sur l'image ci-dessus nous y voyons l'initiation pour la connexion à la base de données relier à l'application.
+
+<img width="629" height="359" alt="image" src="https://github.com/user-attachments/assets/9c8098d2-9311-4b83-893d-b8d098e25e6d" /> 
+
+- Sur l'image ci-dessus nous y voyons l'utilisation de requête SQL directement en python pour pouvoir extraire/modifier/ajouter des données dans la base de données.
+
+
 
 ---
 
@@ -100,8 +111,7 @@ Il s'agit de la classe qui gère le plus de choses, grâce à ses différentes m
 - *Quantité de travail exceptionnelle*  
 - *Qualité du travail remarquable*  
 - *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
-- *Explications claires et structurées*  
+     - *Explications claires et structurées*  
 - *Description sous forme de User Story*
 
 ### *Exemples supplémentaires possibles :*
