@@ -3,7 +3,7 @@
 Colard Manon
 
 ## Rédiger un cahier des charges fonctionnel
-### 1. Séance 1 — Cahier des chargesµ
+### 1. Séance 1 — Cahier des charges
 
 J'ai interrogé le client pour comprendre ces besoins. 
 J'ai réalisé la première version du cahier des charges qui a par la suite été évalué et amélioré par un de mes collègues. 
