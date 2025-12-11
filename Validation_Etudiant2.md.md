@@ -40,7 +40,11 @@ Définir votre propre exception, l’utiliser à bon escient, la lancer et l’a
 
 J'ai fait l'interface graphique de notre application.
 Pour cela, j'ai utilisé tkinter via vscode.
-Le chef Gaston Gourmet nous a fait part de sa volonté d'avoir une interface chaleureuse et gourmande. 
+Le chef Gaston Gourmet nous a fait part de sa volonté d'avoir une interface chaleureuse et gourmande qui fait penser à l'ambiance de son restaurant. 
+
+<img width="469" height="430" alt="image" src="https://github.com/user-attachments/assets/f51874f9-0535-4641-86e2-90a626a4fe68" />
+
+
 Afin que les client puissent avoir une meilleure idée de la table qu'ils choisissent, on a opté pour faire le choix de table via un schéma.
 Les tables déja réservées a l'heure prévue se mettent en rouge afin de pas avoir de doubles réservations.
 
