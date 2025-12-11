@@ -42,7 +42,8 @@ pour cela j'ai utilisé Sqlite via le programme VSCode.
 
 <img width="526" height="488" alt="image" src="https://github.com/user-attachments/assets/5ae360e3-4197-4edd-a67f-5fa9bf805b6c" />
 
-<img width="682" height="368" alt="image" src="https://github.com/user-attachments/assets/8ac54f07-91a8-4da1-a615-a92b04049c54" />
+<img width="754" height="319" alt="image" src="https://github.com/user-attachments/assets/3b9f9f59-db3f-48ef-b4ee-a47e6c67ed0e" />
+
 
 
 → https://github.com/EthanScherli/MiamCorp/blob/main/Gaston_db.sqlite 
