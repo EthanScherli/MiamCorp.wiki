@@ -3,8 +3,7 @@
 ---
 
 ## Nom de l’étudiant
-*Nom, prénom à compléter*
-
+Mostin-Vanderplanck Kylian
 ---
 
 ## Rédiger un cahier des charges fonctionnel
