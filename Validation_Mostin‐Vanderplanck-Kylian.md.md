@@ -4,16 +4,16 @@
 
 ## Nom de l’étudiant
 
-
 Mostin-Vanderplanck Kylian
+
 ---
 
 ## Rédiger un cahier des charges fonctionnel
 
 ### 1. Séance 1 — Cahier des charges
 
-
 Ethan et moi avons effectué une relecture du cahier des charges pour qu'il soit à jour et factuel
+
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
