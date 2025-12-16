@@ -36,7 +36,7 @@ J'ai participé a la création de la classe UtilisateurTest Pour vérifier le bo
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+(https://github.com/EthanScherli/MiamCorp/commit/b0eefc9fb55183b99a58a4eae0e32b87719767a1)
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
@@ -46,10 +46,10 @@ J'ai participé a la création de la classe UtilisateurTest Pour vérifier le bo
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - *expressions régulières*  
 - *filtres et maps*  
-- *fonctions lambda*  
-- *générateurs (hors property)*  
+- *fonctions lambda*   
 - *décorateurs*  
 (https://github.com/EthanScherli/MiamCorp/commit/85dc6c7fc2df95ebe19a4d4a2337496762b155f2)
+(https://github.com/EthanScherli/MiamCorp/commit/b0eefc9fb55183b99a58a4eae0e32b87719767a1)
 
 ---
 
