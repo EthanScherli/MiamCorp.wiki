@@ -20,7 +20,8 @@ Ethan et moi avons effectué une relecture du cahier des charges pour qu'il soit
 
 ### 2. Séance 1 — Diagramme UML
 <img width="967" height="938" alt="image" src="https://github.com/user-attachments/assets/a65d5cb9-5f9e-4ce9-94c5-2be7bebe4dc6" />
-J'ai participé à l'élaboration de la classe Utilisateur et aussi aider Ethan à la réalisation du UtilisateurTest
+
+J'ai participé à l'élaboration de la classe Utilisateur et j'ai aussi aidé Ethan à la réalisation du UtilisateurTest
 
 ---
 
