@@ -19,8 +19,8 @@ Ethan et moi avons effectué une relecture du cahier des charges pour qu'il soit
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-*À quelles parties du diagramme de classes avez-vous collaboré ?*  
-*(Contenu et qualité suffisants.)*
+<img width="967" height="938" alt="image" src="https://github.com/user-attachments/assets/a65d5cb9-5f9e-4ce9-94c5-2be7bebe4dc6" />
+J'ai participé à l'élaboration de la classe Utilisateur et aussi aider Ethan à la réalisation du UtilisateurTest
 
 ---
 
@@ -57,9 +57,8 @@ Création de l'exception personnalisée, class DateInvalideError(Exception) dans
 ## Valider le code produit
 
 ### 8. Séance 3 — Spécifications et tests unitaires
-*Deux spécifications bien rédigées.*  
-*Deux tests unitaires pertinents.*  
-*→ Ajouter le lien GitHub correspondant.*
+Un test pour voir ce qui se passe quand on réserve dans le passé et un dans le futur pour voir comment cela est traité
+→ https://github.com/EthanScherli/MiamCorp/blob/main/test_unitaire.py
 
 ---
 
