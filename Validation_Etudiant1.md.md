@@ -4,7 +4,7 @@
 
 ## Nom de l’étudiant
 
-Mostin-Vanderplanck Kylian
+Scherlippens Ethan
 
 ---
 
@@ -12,7 +12,7 @@ Mostin-Vanderplanck Kylian
 
 ### 1. Séance 1 — Cahier des charges
 
-Ethan et moi avons effectué une relecture du cahier des charges pour qu'il soit à jour et factuel. Nous avons rédigé entièrement aussi les contraites et le prototype
+Kylian et moi avons effectué une relecture du cahier des charges pour qu'il soit à jour et factuel. Nous avons rédigé entièrement aussi les contraites et le prototype
 
 ---
 
