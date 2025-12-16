@@ -27,29 +27,30 @@ Ethan et moi avons effectué une relecture du cahier des charges pour qu'il soit
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-*Principes orienté-objet : définir, instancier et utiliser.*  
-*→ Ajouter le lien GitHub correspondant.*
+Création de la classe "Utilisateur" avec constructeur, attributs privés et méthodes publiques. Instanciation des objets lors de la récupération depuis la base de données  
+→ https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/Utilisateur.py#L4-L22
 
 ### 4. Séance 2 — @property
-*@property : utilisation des getters et setters.*  
-*→ Ajouter le lien GitHub correspondant.*
+
+@property : utilisation des getters et setters. Utilisation dans la classe "Reservation" pour le champ date (vérification que la date n'est pas passée) et dans Utilisateur pour le champ email (vérification du format).
+→ https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/Reservations.py#L19-L21
 
 ### 5. Séance 2 — Containers
-*Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
-*→ Ajouter le lien GitHub correspondant.*
+Structures de données en Python. Utilisation de Listes pour stocker les objets utilisateurs (Main.liste_utilisateur, de Tuples pour récupérer les résultats bruts de la base de données SQLite (fetchall) et de Dictionnaires (**kwargs) dans le décorateur de log.
+→ https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/main.py#L70
 
 ### 6. Séance 2 — Exception
-*Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+Création de l'exception personnalisée, class DateInvalideError(Exception) dans "Reservations". Elle est levée si on tente de réserver dans le passé, et attrapée dans l'interface grapgique pour afficher un pop-up.
+→ https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/Reservations.py#L6-L7
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
-- *expressions régulières*  
-- *filtres et maps*  
-- *fonctions lambda*  
-- *générateurs (hors property)*  
-- *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+- ******Expressions régulières (Regex) ******: Une validation robust de l'email dans le setter dans "Utilisateur"
+→ https://github.com/EthanScherli/MiamCorp/blob/1159e5e00cf361bf7fce42b053381cd1e5250a77/Utilisateur.py#L16-L22
+- Décorateurs : Création de @log_action dans "application" pour enregistrer automatiquement toutes les actions utilisateurs dans un fichier texte
+→ https://github.com/EthanScherli/MiamCorp/blob/1159e5e00cf361bf7fce42b053381cd1e5250a77/application.py#L8-L25
+- 
+→
 
 ---
 
@@ -66,8 +67,8 @@ Ethan et moi avons effectué une relecture du cahier des charges pour qu'il soit
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
+- ******En pratique****** : J'ai effectué des relectures pour corriger divers bugs différents dont l'intégrité de la base de données. J'ai implémenté la sécurisation des saises avec Regex et des Exceptions.
+- ******Dans l’organisation****** : 
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
