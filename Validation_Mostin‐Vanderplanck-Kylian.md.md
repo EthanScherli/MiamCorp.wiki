@@ -68,40 +68,22 @@ Un test pour voir ce qui se passe quand on réserve dans le passé et un dans le
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
 - ******En pratique****** : J'ai effectué des relectures pour corriger divers bugs différents dont l'intégrité de la base de données. J'ai implémenté la sécurisation des saises avec Regex et des Exceptions.
-- ******Dans l’organisation****** : 
+- ******Dans l’organisation****** : Le groupe de 4 était séparé en 2 groupes de 2 avec peu de communication, ce pourquoi il y a une base de données non-utilisée, cependant nous avons essayé de faire de notre mieux en participant un peu à tout.
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+- *format de noms de commits* : Explication brève 
+- *nombre de commits* : 14  
+- *utilisation de branches* : utilisation du main 
+- *autres éléments pertinents* : mise en forme du texte
 
 ---
 
 ## Bonus
-
-*Lister et expliquer, avec liens github, les éléments valorisants, par exemple:*  
-- *Quantité de travail exceptionnelle*  
-- *Qualité du travail remarquable*  
-- *Concepts avancés bien utilisés*  
-- *Réalisation particulièrement intéressante* → *ajouter lien GitHub*  
 - *Explications claires et structurées*  
-- *Description sous forme de User Story*
-
-### *Exemples supplémentaires possibles :*
-- *Application communiquant via des sockets*  
 - *Application exploitant une base de données*  
-- *Architecture de type MVW (Model-View-Whatever) avec plusieurs interfaces synchrones*  
-- *Programmation concurrente*  
-- *Packaging complet d’une application (exécutable autonome)*  
 - *Mise en place d’un système de logs adéquat*  
-- *Workflow collaboratif Git (branches parallèles)*  
-- *Automatisation d’étapes DevOps (CI/CD)*  
-- *Pipeline avec GitHub Actions*  
-- *Script automatisant des tâches système*
-- *...*
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : 16/12/2025*
