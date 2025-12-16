@@ -66,14 +66,12 @@ J'ai participé a la création de la classe UtilisateurTest Pour vérifier le bo
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- *en pratique*  
-- *dans l’organisation*
-
+- Diagrammes des classes tests unitaires des différentes classes du projet 
+- Le groupe n'était pas très organiser donc on a essayé de faire au mieux 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
-- *format de noms de commits*  
-- *nombre de commits*  
-- *utilisation de branches*  
-- *autres éléments pertinents*
+- A chaque fois explication de ce qui a été changé ou créé
+- 4 
+
 
 *Dernière mise à jour : [16/12/2025]*
