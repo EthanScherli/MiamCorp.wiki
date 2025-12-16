@@ -1,6 +1,6 @@
 CAHIER DES CHARGES
 
-##1.	Présentation du client
+## 1.	Présentation du client
 
 Gaston Gourmet, chef étoilé et propriétaire du restaurant La Bonne Fourchette.
 ---
