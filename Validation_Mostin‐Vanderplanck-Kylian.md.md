@@ -45,12 +45,12 @@ Création de l'exception personnalisée, class DateInvalideError(Exception) dans
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
-- ******Expressions régulières (Regex) ******: Une validation robust de l'email dans le setter dans "Utilisateur"
+- Expressions régulières (Regex) : Une validation robust de l'email dans le setter dans "Utilisateur"
 → https://github.com/EthanScherli/MiamCorp/blob/1159e5e00cf361bf7fce42b053381cd1e5250a77/Utilisateur.py#L16-L22
 - Décorateurs : Création de @log_action dans "application" pour enregistrer automatiquement toutes les actions utilisateurs dans un fichier texte
 → https://github.com/EthanScherli/MiamCorp/blob/1159e5e00cf361bf7fce42b053381cd1e5250a77/application.py#L8-L25
-- 
-→
+- Filtres et Lambda : Utilisation de filter() avec une fonction lambda pour trier les tables du restaurant selon leur capacité d'accueil.
+→ https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/application.py#L172-L184
 
 ---
 
