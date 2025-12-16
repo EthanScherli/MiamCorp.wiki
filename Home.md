@@ -19,7 +19,7 @@
 
 ## Validations individuelles
 
-- *[Validation Étudiant 1 – Nom](./Validation_Etudiant1.md)*
+- *[Validation Étudiant 1 – Scherlippens Ethan](./Validation_Etudiant1.md)*
 - *[Validation Étudiant 2 – Colard Manon](./Validation_Etudiant2.md)*
 - *[Validation Étudiant 3 – Desbeek Lucas](./Validation_Etudiant3.md)*
 - *[Validation Étudiant 4 – Mostin-Vanderplanck](./Validation_Mostin%E2%80%90Vanderplanck-Kylian.md)*
