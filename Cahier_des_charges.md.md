@@ -78,5 +78,3 @@ Le projet est prévu pour décembre. Cela prévoit une période de 1 mois.
 ## 11.	 Prototype/MVP
 
 Une ébauche du site internet de réservation qui va droit en but sans être complet
-
----
