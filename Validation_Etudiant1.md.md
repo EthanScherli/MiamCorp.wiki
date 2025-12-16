@@ -40,7 +40,7 @@ J'ai participé a la création de la classe UtilisateurTest Pour vérifier le bo
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-*→ Ajouter le lien GitHub correspondant.*
+(https://github.com/EthanScherli/MiamCorp/commit/4906600911e8bbc25f4a47de9e1ff46de883c6ed)
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
