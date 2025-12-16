@@ -49,7 +49,7 @@ J'ai participé a la création de la classe UtilisateurTest Pour vérifier le bo
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
-*→ Ajouter trois liens GitHub correspondant.*
+(https://github.com/EthanScherli/MiamCorp/commit/85dc6c7fc2df95ebe19a4d4a2337496762b155f2)
 
 ---
 
