@@ -21,24 +21,27 @@ Ethan et moi avons effectué une relecture du cahier des charges pour qu'il soit
 ### 2. Séance 1 — Diagramme UML
 <img width="967" height="938" alt="image" src="https://github.com/user-attachments/assets/a65d5cb9-5f9e-4ce9-94c5-2be7bebe4dc6" />
 
-J'ai participé à l'élaboration de la classe Utilisateur et j'ai aussi aidé Ethan à la réalisation du UtilisateurTest
+J'ai réalisé le Menu qui liste le menu du jour au restaurant, il contient le nom de l'article, son prix, ainsi que sa catégorie (boissons, entrée, plat, dessert). Il y a aussi get_menu_du_jour qui sert à envoyer le menu du jour 
 
 ---
 
 ## Écrire une application Python, en suivant les bonnes pratiques de programmation
 
 ### 3. Séance 1 — Base OO
-Création de la classe "Utilisateur" avec constructeur, attributs privés et méthodes publiques. Instanciation des objets lors de la récupération depuis la base de données  
-→ https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/Utilisateur.py#L4-L22
+Création de la classe "Plat" ainsi qu'une fonction de génération de données, "get_menu_du_jour", l'application le récupère pour afficher le menu du jour.
+
+→ https://github.com/EthanScherli/MiamCorp/blob/fbbbddfc92ee001699711a61ed51c8487bf439b6/Menu.py#L1-L5
 
 ### 4. Séance 2 — @property
 
 @property : utilisation des getters et setters. Utilisation dans la classe "Reservation" pour le champ date (vérification que la date n'est pas passée) et dans Utilisateur pour le champ email (vérification du format).
+
 → https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/Reservations.py#L19-L21
 
 ### 5. Séance 2 — Containers
 Structures de données en Python. Utilisation de Listes pour stocker les objets utilisateurs (Main.liste_utilisateur, de Tuples pour récupérer les résultats bruts de la base de données SQLite (fetchall) et de Dictionnaires (**kwargs) dans le décorateur de log.
-→ https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/main.py#L70
+
+→ https://github.com/EthanScherli/MiamCorp/blob/fbbbddfc92ee001699711a61ed51c8487bf439b6/application.py#L12-L29
 
 ### 6. Séance 2 — Exception
 Création de l'exception personnalisée, class DateInvalideError(Exception) dans "Reservations". Elle est levée si on tente de réserver dans le passé, et attrapée dans l'interface grapgique pour afficher un pop-up.
@@ -47,10 +50,15 @@ Création de l'exception personnalisée, class DateInvalideError(Exception) dans
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
 - Expressions régulières (Regex) : Une validation robust de l'email dans le setter dans "Utilisateur"
+
 → https://github.com/EthanScherli/MiamCorp/blob/1159e5e00cf361bf7fce42b053381cd1e5250a77/Utilisateur.py#L16-L22
+
 - Décorateurs : Création de @log_action dans "application" pour enregistrer automatiquement toutes les actions utilisateurs dans un fichier texte
+
 → https://github.com/EthanScherli/MiamCorp/blob/1159e5e00cf361bf7fce42b053381cd1e5250a77/application.py#L8-L25
+
 - Filtres et Lambda : Utilisation de filter() avec une fonction lambda pour trier les tables du restaurant selon leur capacité d'accueil.
+
 → https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/application.py#L172-L184
 
 ---
@@ -59,6 +67,7 @@ Création de l'exception personnalisée, class DateInvalideError(Exception) dans
 
 ### 8. Séance 3 — Spécifications et tests unitaires
 Un test pour voir ce qui se passe quand on réserve dans le passé et un dans le futur pour voir comment cela est traité
+
 → https://github.com/EthanScherli/MiamCorp/blob/main/test_unitaire.py
 
 ---
@@ -73,7 +82,7 @@ Un test pour voir ce qui se passe quand on réserve dans le passé et un dans le
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits* : Explication brève 
-- *nombre de commits* : 14  
+- *nombre de commits* : 16 
 - *utilisation de branches* : utilisation du main 
 - *autres éléments pertinents* : mise en forme du texte
 
