@@ -106,4 +106,4 @@
 
 ---
 
-*Dernière mise à jour : [20/11/2025]*
+*Dernière mise à jour : [18/12/2025]*
