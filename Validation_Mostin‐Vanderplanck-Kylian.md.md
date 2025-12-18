@@ -67,7 +67,7 @@ Un test pour voir ce qui se passe quand on réserve dans le passé et un dans le
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- ******En pratique****** : J'ai effectué des relectures pour corriger divers bugs différents dont l'intégrité de la base de données. J'ai implémenté la sécurisation des saises avec Regex et des Exceptions.
+- ******En pratique****** : J'ai effectué des relectures pour corriger divers bugs différents dont l'intégrité de la base de données. J'ai implémenté la sécurisation des saisies avec l'email avec Regex et des Exceptions. J'ai réalisé 2 tests unitaire pour m'assurer la bonne fonction de la date de réservation  
 - ******Dans l’organisation****** : Le groupe de 4 était séparé en 2 groupes de 2 avec peu de communication, ce pourquoi il y a une base de données non-utilisée, cependant nous avons essayé de faire de notre mieux en participant un peu à tout.
 
 ### 10. Séance 3 — Git
