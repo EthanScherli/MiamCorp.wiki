@@ -44,7 +44,7 @@
 ### 2. Concevoir et modéliser une solution sur base d’un cahier des charges
 
 #### 2.1 Diagrammes de classes
-<img width="1267" height="543" alt="image" src="https://github.com/user-attachments/assets/3a63d038-de92-4319-9d6e-e1004bfe1bc5" />
+<img width="967" height="938" alt="image" src="https://github.com/user-attachments/assets/a65d5cb9-5f9e-4ce9-94c5-2be7bebe4dc6" />
 
 #### 2.2 EPIC / User stories
 *(+) L’application est découpée en EPIC et User Stories.*
