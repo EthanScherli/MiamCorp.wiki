@@ -47,7 +47,7 @@
 <img width="967" height="938" alt="image" src="https://github.com/user-attachments/assets/a65d5cb9-5f9e-4ce9-94c5-2be7bebe4dc6" />
 
 #### 2.2 EPIC / User stories
-*(+) L’application est découpée en EPIC et User Stories.*
+*(+) [EPIC et User Stories](./Epic_User_Stories.md)*
 
 #### 2.3 Application obtenue
 *(+++) Le résultat répond au besoin (bonus : les dépasse, agréable à utiliser, joli).*
