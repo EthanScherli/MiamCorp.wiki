@@ -13,7 +13,7 @@
 - *Étudiant 4 — Mostin-Vanderplanck Kylian*
 
 ### Sujet du groupe
-> *Décrire brièvement le sujet du projet.*
+> Création d'un programme permettant à notre client de gérer plus facilement les réservations de son restaurant 
 
 ---
 
@@ -22,7 +22,7 @@
 - *[Validation Étudiant 1 – Scherlippens Ethan](./Validation_Etudiant1.md)*
 - *[Validation Étudiant 2 – Colard Manon](./Validation_Etudiant2.md)*
 - *[Validation Étudiant 3 – Desbeek Lucas](./Validation_Etudiant3.md)*
-- *[Validation Étudiant 4 – Mostin-Vanderplanck](./Validation_Mostin%E2%80%90Vanderplanck-Kylian.md)*
+- *[Validation Étudiant 4 – Mostin-Vanderplanck Kylian](./Validation_Mostin%E2%80%90Vanderplanck-Kylian.md)*
 
 ---
 
