@@ -12,7 +12,7 @@ Mostin-Vanderplanck Kylian
 
 ### 1. Séance 1 — Cahier des charges
 
-Ethan et moi avons effectué une relecture du cahier des charges pour qu'il soit à jour et factuel. Nous avons rédigé entièrement aussi les contraites et le prototype
+Ethan et moi avons effectué une relecture du cahier des charges pour qu'il soit à jour et factuel. Nous avons rédigé entièrement aussi les points sur les contraintes et le prototype. J'ai aussi réalisé la mise en page
 
 ---
 
