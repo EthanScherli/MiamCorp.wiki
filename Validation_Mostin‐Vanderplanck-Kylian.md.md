@@ -45,6 +45,7 @@ Structures de données en Python. Utilisation de Listes pour stocker les objets 
 
 ### 6. Séance 2 — Exception
 Création de l'exception personnalisée, class DateInvalideError(Exception) dans "Reservations". Elle est levée si on tente de réserver dans le passé, et attrapée dans l'interface grapgique pour afficher un pop-up.
+
 → https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/Reservations.py#L6-L7
 
 ### 7. Séance 2 — Avancé
