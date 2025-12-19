@@ -55,13 +55,28 @@ Définir votre propre exception, l’utiliser à bon escient, la lancer et l’a
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
 
-* expressions régulières
-* filtres et maps
-* fonctions lambda
-* générateurs (hors property)
-* décorateurs
-→ Ajouter trois liens GitHub correspondant.
+J'ai modifié la fonction "voirReservation" afin que le Chef Gourmet puisse avoir accès a toutes les réservations lorsqu'il se connecte en tant qu'admin.
 
+def voirReservation(self):
+            try:
+                connexion = sqlite3.connect(DB_PATH)
+                curseur = connexion.cursor()
+                if self.utilisateur.role == "client":
+                    curseur.execute("SELECT * FROM reservations WHERE id_util = ?", (self.utilisateur.id_util,))
+                else:
+                     curseur.execute("SELECT * FROM reservations")
+                lignes = curseur.fetchall()
+                if not lignes:
+                    print("Vous n'avez aucune réservation.")
+                else:
+                    for ligne in lignes:
+                        resa = Reservation(*ligne)
+                        print(resa)
+                connexion.close()
+            except Exception as e:
+                print("Erreur lors de la lecture des réservations :", e)
+
+--> https://github.com/EthanScherli/MiamCorp/blob/main/application.py 
 
 
 ## Valider le code produit
