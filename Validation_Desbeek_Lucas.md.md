@@ -86,6 +86,10 @@ Il s'agit de la classe qui gère le plus de choses, grâce à ses différentes m
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
 *→ Ajouter le lien GitHub correspondant.*
+<img width="728" height="400" alt="image" src="https://github.com/user-attachments/assets/02700a2f-4198-4ec7-9363-1feeced354c5" />
+
+<img width="868" height="180" alt="image" src="https://github.com/user-attachments/assets/c9af4f7a-45fc-40f4-a2e8-d146101d2a57" />
+
 
 ---
 
