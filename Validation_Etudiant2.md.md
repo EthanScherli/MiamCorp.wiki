@@ -49,8 +49,10 @@ pour cela j'ai utilisé Sqlite via le programme VSCode.
 → https://github.com/EthanScherli/MiamCorp/blob/main/Gaston_db.sqlite 
 
 ### 6. Séance 2 — Exception
-Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.
+J'ai codé une exception qui permet de vérifier que le nombre de personnes indiquées ne dépasse pas la capacité de la table choisie.
+(CapaciteTableDepasseeError)
 
+--> https://github.com/EthanScherli/MiamCorp/blob/main/application.py 
 
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
@@ -62,8 +64,11 @@ J'ai modifié la fonction "voirReservation" afin que le Chef Gourmet puisse avoi
 
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
-Deux spécifications bien rédigées.
-Deux tests unitaires pertinents.
+1) test qui vérifie que la capacité de la table n'est pas dapssée.
+
+<img width="747" height="293" alt="image" src="https://github.com/user-attachments/assets/49c86a88-a23a-4833-a3fe-3a43f02702e5" />
+
+-->https://github.com/EthanScherli/MiamCorp/blob/main/test_unitaire.py 
 → Ajouter le lien GitHub correspondant.
 Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
