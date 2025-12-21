@@ -57,10 +57,21 @@ J'ai codé une exception qui permet de vérifier que le nombre de personnes indi
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
 
-J'ai modifié la fonction "voirReservation" afin que le Chef Gourmet puisse avoir accès a toutes les réservations lorsqu'il se connecte en tant qu'admin.
+* J'ai modifié la fonction "voirReservation" afin que le Chef Gourmet puisse avoir accès a toutes les réservations lorsqu'il se connecte en tant qu'admin.
 
 --> https://github.com/EthanScherli/MiamCorp/blob/main/application.py 
 
+* J'ai ajouté une vérification afin qu'on ne puisse pas réserva une table si le nombre de personne dépasse sa capacité.
+
+<img width="989" height="581" alt="image" src="https://github.com/user-attachments/assets/6742c17c-3df9-4296-978e-35bf5556ec30" />
+
+-->https://github.com/EthanScherli/MiamCorp/blob/main/application.py
+
+* J'ai ajouté une vérification afin qu'on ne puisse pas réserver une table qui n'existe pas.
+
+<img width="890" height="341" alt="image" src="https://github.com/user-attachments/assets/d860f8f3-a073-4e4e-a0d6-aa8fccc5c01e" />
+
+-->https://github.com/EthanScherli/MiamCorp/blob/main/application.py
 
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
