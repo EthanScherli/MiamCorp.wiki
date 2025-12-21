@@ -34,7 +34,7 @@ definition et instanciation ligne 6
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
-(https://github.com/EthanScherli/MiamCorp/commit/85dc6c7fc2df95ebe19a4d4a2337496762b155f2)
+(https://github.com/EthanScherli/MiamCorp/commit/cbd36011faa56a0807fa674c5c2597b95cc07c93)
 
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
