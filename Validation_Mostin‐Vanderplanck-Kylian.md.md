@@ -69,7 +69,7 @@ Création de l'exception personnalisée, class DateInvalideError(Exception) dans
 ### 8. Séance 3 — Spécifications et tests unitaires
 Un test pour voir ce qui se passe quand on réserve dans le passé et un dans le futur pour voir comment cela est traité
 
-→ https://github.com/EthanScherli/MiamCorp/blob/main/test_unitaire.py
+→ https://github.com/EthanScherli/MiamCorp/blob/4e1f239bc9b29b6ff6b99d32133b7dcdf554531e/test_unitaire.py#L1-L51
 
 ---
 
@@ -83,7 +83,7 @@ Un test pour voir ce qui se passe quand on réserve dans le passé et un dans le
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits* : Explication brève 
-- *nombre de commits* : 16 
+- *nombre de commits* : 18 
 - *utilisation de branches* : utilisation du main 
 - *autres éléments pertinents* : mise en forme du texte
 
@@ -91,11 +91,21 @@ Un test pour voir ce qui se passe quand on réserve dans le passé et un dans le
 
 ## Bonus
 - *Explications claires et structurées*  
+Get et Post clairs
+
+→ https://github.com/EthanScherli/MiamCorp/blob/4e1f239bc9b29b6ff6b99d32133b7dcdf554531e/test_unitaire.py#L1-L51
+
 - *Application exploitant une base de données*  
+
 Création d'une Base de données au cas où elle n'existe pas ou plus.
+
 → https://github.com/EthanScherli/MiamCorp/blob/7f56f4dd9803bcffc3759fac002327ebf93c21a0/main.py#L14-L59
+
 - *Mise en place d’un système de logs adéquat*  
-Les logs sont affichés dans un fichier texte adéquat quand nous utilisons une commande, dont celle pour réserver une table, elle affiche si c'est un succès ou non et la date de l'exécution
+
+Les logs sont affichés dans un fichier texte adéquat quand nous utilisons une commande, dont celle pour réserver une table, elle affiche si c'est un 
+succès ou non et la date de l'exécution
+
 → https://github.com/EthanScherli/MiamCorp/blob/1159e5e00cf361bf7fce42b053381cd1e5250a77/application.py#L8-L25
 
 
