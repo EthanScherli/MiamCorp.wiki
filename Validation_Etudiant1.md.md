@@ -42,7 +42,9 @@ definition et instanciation ligne 6
 
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
-(https://github.com/EthanScherli/MiamCorp/commit/4906600911e8bbc25f4a47de9e1ff46de883c6ed)
+(https://github.com/EthanScherli/MiamCorp/commit/82827dc47959128974caa32443a0ec8298e5bc25)
+
+Elle est levée dans les setters de la classe Utilisateur lorsque les informations sont invalides (nom vide, prénom vide, email incorrect, rôle invalide ou mot de passe vide).
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
