@@ -39,7 +39,7 @@ Création de la classe "Plat" ainsi qu'une fonction de génération de données,
 → https://github.com/EthanScherli/MiamCorp/blob/4906600911e8bbc25f4a47de9e1ff46de883c6ed/Reservations.py#L19-L21
 
 ### 5. Séance 2 — Containers
-Structures de données en Python. Utilisation de Listes pour stocker les objets utilisateurs (Main.liste_utilisateur, de Tuples pour récupérer les résultats bruts de la base de données SQLite (fetchall) et de Dictionnaires (**kwargs) dans le décorateur de log.
+Structures de données en Python. Utilisation de Tuples pour récupérer les résultats bruts  de Dictionnaires (**kwargs) dans le décorateur de log.
 
 → https://github.com/EthanScherli/MiamCorp/blob/fbbbddfc92ee001699711a61ed51c8487bf439b6/application.py#L12-L29
 
