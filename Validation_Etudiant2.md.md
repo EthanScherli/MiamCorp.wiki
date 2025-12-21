@@ -5,14 +5,14 @@ Colard Manon
 ## Rédiger un cahier des charges fonctionnel
 ### 1. Séance 1 — Cahier des charges
 
-J'ai interrogé le client pour comprendre ces besoins. 
-J'ai réalisé la première version du cahier des charges qui a par la suite été évalué et amélioré par un de mes collègues. 
+J'ai interrogé le client pour comprendre ses besoins. 
+J'ai réalisé la première version du cahier des charges qui a par la suite été évaluée et amélioré par un de mes collègues. 
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 ### 2. Séance 1 — Diagramme UML
 
-J'ai fait la classe réservation.
-Cela permettra aux utilisateurs de créer leur réservation. On y a ajouter une méthode pour pouvoir supprimer une réservation une fois sa date dépassée.
+J'ai créé la classe réservation.
+Cela permettra aux utilisateurs de créer leur réservation. On y a ajouté une méthode pour pouvoir supprimer une réservation une fois la date dépassée.
 
 <img width="322" height="401" alt="image" src="https://github.com/user-attachments/assets/ede7903b-3297-4588-8750-e20ea854d5b2" />
 
@@ -21,7 +21,7 @@ Cela permettra aux utilisateurs de créer leur réservation. On y a ajouter une 
 3. Séance 1 — Base OO
 Principes orienté-objet : définir, instancier et utiliser.
 
-J'ai créé la classe réservations.
+J'ai créé la classe Réservations.
 → https://github.com/EthanScherli/MiamCorp/blob/main/Reservations.py 
 
 ### 4. Séance 2 — @property
@@ -30,7 +30,7 @@ J'ai créé la classe réservations.
 5. Séance 2 — Containers
 Structures de données en Python (listes, dictionnaires, ensembles, tuples…).
 
-J'ai créé la base de donnée qui va nous être utile afin d'enregistrer les informations des utilisateurs, des réservations et des tables disponibles du restaurant.
+J'ai créé la base de données qui nous sera utile afin d'enregistrer les informations des utilisateurs, des réservations et des tables disponibles du restaurant.
 pour cela j'ai utilisé Sqlite via le programme VSCode.
 
 <img width="2360" height="640" alt="image" src="https://github.com/user-attachments/assets/c9eca01c-0d28-4923-b040-57b5159765d1" />
@@ -57,7 +57,7 @@ J'ai codé une exception qui permet de vérifier que le nombre de personnes indi
 ### 7. Séance 2 — Avancé
 Utilisation d’au moins trois fonctionnalités parmi :
 
-* J'ai modifié la fonction "voirReservation" afin que le Chef Gourmet puisse avoir accès a toutes les réservations lorsqu'il se connecte en tant qu'admin.
+* J'ai modifié la fonction "voirReservation" afin que le Chef Gourmet puisse avoir accès à toutes les réservations lorsqu'il se connecte en tant qu'admin.
 
 --> https://github.com/EthanScherli/MiamCorp/blob/main/application.py 
 
@@ -70,7 +70,7 @@ Utilisation d’au moins trois fonctionnalités parmi :
 
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
-1) test qui vérifie que la capacité de la table n'est pas depassée.
+1) test qui vérifie que la capacité de la table n'est pas dépassée.
 
 <img width="747" height="293" alt="image" src="https://github.com/user-attachments/assets/49c86a88-a23a-4833-a3fe-3a43f02702e5" />
 
@@ -93,8 +93,8 @@ Le chef Gaston Gourmet nous a fait part de sa volonté d'avoir une interface cha
 <img width="469" height="430" alt="image" src="https://github.com/user-attachments/assets/f51874f9-0535-4641-86e2-90a626a4fe68" />
 
 
-Afin que les client puissent avoir une meilleure idée de la table qu'ils choisissent, on a opté pour faire le choix de table via un schéma.
-Les tables déja réservées a l'heure prévue se mettent en rouge afin de pas avoir de doubles réservations.
+Afin que les clients puissent avoir une meilleure idée de la table qu'ils choisissent, on a opté pour faire le choix de table via un schéma.
+Les tables déjà réservées à l'heure prévue se mettent en rouge afin de pas avoir de doubles réservations.
 
 <img width="1171" height="865" alt="image" src="https://github.com/user-attachments/assets/fbd31001-5765-44a5-8f6c-d176a97ff42d" />
 
