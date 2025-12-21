@@ -46,14 +46,14 @@ definition et instanciation ligne 6
 
 Elle est levée dans les setters de la classe Utilisateur lorsque les informations sont invalides (nom vide, prénom vide, email incorrect, rôle invalide ou mot de passe vide).
 
-### 7. Séance 2 — Avancé
-*Utilisation d’au moins trois fonctionnalités parmi :*  
-- *expressions régulières*  
+### 7. Séance 2 — Avancé  
 - *filtres et maps*  
 - *fonctions lambda*   
 - *décorateurs*  
-(https://github.com/EthanScherli/MiamCorp/commit/85dc6c7fc2df95ebe19a4d4a2337496762b155f2)
-(https://github.com/EthanScherli/MiamCorp/commit/b0eefc9fb55183b99a58a4eae0e32b87719767a1)
+(https://github.com/EthanScherli/MiamCorp/commit/c9431acb58b46ef02245eb83ebe2364980c81cba)
+(https://github.com/EthanScherli/MiamCorp/commit/cbd36011faa56a0807fa674c5c2597b95cc07c93)
+- Ajout d'un test qui utilise une fonction lambda, map et list (Ligne 78)
+- Décorateurs (Ligne 12)
 
 ---
 
