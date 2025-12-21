@@ -19,7 +19,7 @@ Ethan et moi avons effectué une relecture du cahier des charges pour qu'il soit
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
 
 ### 2. Séance 1 — Diagramme UML
-<img width="967" height="938" alt="image" src="https://github.com/user-attachments/assets/a65d5cb9-5f9e-4ce9-94c5-2be7bebe4dc6" />
+<img width="1135" height="748" alt="image" src="https://github.com/user-attachments/assets/559f9e25-53f5-4e8a-a955-8158a235b9e8" />
 
 J'ai réalisé le Menu qui liste le menu du jour au restaurant, il contient le nom de l'article, son prix, ainsi que sa catégorie (boissons, entrée, plat, dessert). Il y a aussi get_menu_du_jour qui sert à envoyer le menu du jour 
 
