@@ -78,7 +78,7 @@ Elle est levée dans les setters de la classe Utilisateur lorsque les informatio
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - A chaque fois explication de ce qui a été changé ou créé
-- 4 
+- 14 
 
 
-*Dernière mise à jour : [16/12/2025]*
+*Dernière mise à jour : [21/12/2025]*
