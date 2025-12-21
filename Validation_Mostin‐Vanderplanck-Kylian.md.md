@@ -77,8 +77,8 @@ Un test pour voir ce qui se passe quand on réserve dans le passé et un dans le
 
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
-- ******En pratique****** : J'ai effectué des relectures pour corriger divers bugs différents dont l'intégrité de la base de données. J'ai implémenté la sécurisation des saisies avec l'email avec Regex et des Exceptions. J'ai réalisé 2 tests unitaire pour m'assurer la bonne fonction de la date de réservation  
-- ******Dans l’organisation****** : Le groupe de 4 était séparé en 2 groupes de 2 avec peu de communication, ce pourquoi il y a une base de données non-utilisée, cependant nous avons essayé de faire de notre mieux en participant un peu à tout.
+- ******En pratique****** : J'ai effectué des relectures pour corriger divers bugs différents dont sur la base de données. J'ai implémenté la sécurisation des saisies avec l'email avec Regex et des Exceptions. J'ai réalisé 2 tests unitaire pour m'assurer la bonne fonction de la date de réservation, ainsi que le fichier "Menu" pour montrer la liste des plats du jour. 
+- ******Dans l’organisation****** : Le groupe de 4 était séparé en 2 groupes de 2 avec peu de communication entre les 2, nous avons tous probablement laissé couler et ce pourquoi il y a une base de données non-utilisée, cependant nous avons essayé de fournir la part de travail nécessaire dans le projet.
 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
@@ -92,8 +92,13 @@ Un test pour voir ce qui se passe quand on réserve dans le passé et un dans le
 ## Bonus
 - *Explications claires et structurées*  
 - *Application exploitant une base de données*  
+Création d'une Base de données au cas où elle n'existe pas ou plus.
+→ https://github.com/EthanScherli/MiamCorp/blob/7f56f4dd9803bcffc3759fac002327ebf93c21a0/main.py#L14-L59
 - *Mise en place d’un système de logs adéquat*  
+Les logs sont affichés dans un fichier texte adéquat quand nous utilisons une commande, dont celle pour réserver une table, elle affiche si c'est un succès ou non et la date de l'exécution
+→ https://github.com/EthanScherli/MiamCorp/blob/1159e5e00cf361bf7fce42b053381cd1e5250a77/application.py#L8-L25
+
 
 ---
 
-*Dernière mise à jour : 16/12/2025*
+*Dernière mise à jour : 21/12/2025*
