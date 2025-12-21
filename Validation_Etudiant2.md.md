@@ -75,12 +75,18 @@ Utilisation d’au moins trois fonctionnalités parmi :
 
 ## Valider le code produit
 ### 8. Séance 3 — Spécifications et tests unitaires
-1) test qui vérifie que la capacité de la table n'est pas dapssée.
+1) test qui vérifie que la capacité de la table n'est pas depassée.
 
 <img width="747" height="293" alt="image" src="https://github.com/user-attachments/assets/49c86a88-a23a-4833-a3fe-3a43f02702e5" />
 
 -->https://github.com/EthanScherli/MiamCorp/blob/main/test_unitaire.py 
-→ Ajouter le lien GitHub correspondant.
+
+2)test qui vérifie que l'id de la table existe.
+
+<img width="765" height="878" alt="image" src="https://github.com/user-attachments/assets/e3e792e3-8217-489e-9ba3-fa573a160353" />
+
+-->https://github.com/EthanScherli/MiamCorp/blob/main/test_unitaire.py
+
 Comprendre et participer à l’organisation d’un projet informatique
 ### 9. Séance 3 — Participation
 Expliquer votre apport dans le projet :
