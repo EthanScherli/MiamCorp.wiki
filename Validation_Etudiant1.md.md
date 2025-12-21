@@ -62,7 +62,7 @@ Elle est levée dans les setters de la classe Utilisateur lorsque les informatio
 ### 8. Séance 3 — Spécifications et tests unitaires
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
-(https://github.com/EthanScherli/MiamCorp/commit/85dc6c7fc2df95ebe19a4d4a2337496762b155f2)
+(https://github.com/EthanScherli/MiamCorp/commit/0a4c01b0d20ecc7410069ffdf41801a072d5ab66)
 
 ---
 
@@ -71,7 +71,7 @@ Elle est levée dans les setters de la classe Utilisateur lorsque les informatio
 ### 9. Séance 3 — Participation
 *Expliquer votre apport dans le projet :*  
 - Diagrammes des classes tests unitaires des différentes classes du projet 
-- Le groupe n'était pas très organiser donc on a essayé de faire au mieux 
+- Le groupe n'était pas très organisé donc on a essayé de faire au mieux 
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - A chaque fois explication de ce qui a été changé ou créé
