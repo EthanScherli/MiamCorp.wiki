@@ -72,9 +72,7 @@ Elle est levée dans les setters de la classe Utilisateur lorsque les informatio
 ## Comprendre et participer à l’organisation d’un projet informatique
 
 ### 9. Séance 3 — Participation
-*Expliquer votre apport dans le projet :*  
-- Diagrammes des classes tests unitaires des différentes classes du projet 
-- Le groupe n'était pas très organisé donc on a essayé de faire au mieux 
+Dans ce projet, j’ai rédigé des tests unitaires complets avec pytest et mock pour valider les fonctionnalités critiques et assurer la robustesse du code. Sur le plan organisationnel, j’ai structuré les fichiers du projet de manière cohérente, documenté les méthodes avec des docstrings et créé des tableaux de jeux de tests PRE/POST pour faciliter la traçabilité. Enfin, j’ai intégré des améliorations fonctionnelles comme le choix du rôle via liste déroulante, le message de bienvenue personnalisé et la gestion d’exceptions spécifiques pour sécuriser les entrées utilisateurs.
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - A chaque fois explication de ce qui a été changé ou créé
