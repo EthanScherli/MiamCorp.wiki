@@ -63,7 +63,10 @@ Elle est levée dans les setters de la classe Utilisateur lorsque les informatio
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
 (https://github.com/EthanScherli/MiamCorp/commit/0a4c01b0d20ecc7410069ffdf41801a072d5ab66)
+(https://github.com/EthanScherli/MiamCorp/commit/d35024915a4fbf829fa9c57ed7a6f0218a50bd3e)
 
+- Tests unitaires et PRE-POST
+- Tableau jeu de tests
 ---
 
 ## Comprendre et participer à l’organisation d’un projet informatique
