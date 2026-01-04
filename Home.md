@@ -65,8 +65,12 @@
 #### 3.3 MVP
 *(+) Un MVP a été réalisé.*
 
+<img width="680" height="519" alt="image" src="https://github.com/user-attachments/assets/2a521261-c8f3-4819-8139-b89a3cfc967d" />
+
 #### 3.4 Interface console
 *(+++) Programme Python interactif avec interface en ligne de commande claire et documentée.*
+
+--> https://github.com/EthanScherli/MiamCorp/blob/main/main.py
 
 #### 3.5 Cohérence
 *(+) Le code correspond aux diagrammes de classes.*
