@@ -89,6 +89,8 @@
 #### 4.1 Testing
 *(++) Tests réalisés, politique de tests et code coverage.*
 
+--> https://github.com/EthanScherli/MiamCorp/blob/main/test_unitaire.py
+
 ---
 
 ### 5. Comprendre et participer à l’organisation d’un projet informatique
@@ -96,12 +98,19 @@
 #### 5.1 Projet
 *(++) Lister ce que vous avez réalisé ou non pour chacune des étapes d’un projet informatique :*  
 1. *Analyse*  
+-> Réalisation d'un diagramme des classes et d'un MVP cohérent.
 2. *Planning*  
+-> Attribution autonome des différentes tâches à effectuer. 
 3. *Design*  
+-> Mise en place d'une interface graphique simple et fonctionnel. 
 4. *Développement*  
+-> Code répartie dans différentes classes de manières à respecter le diagramme des classes.
 5. *Testing*  
+-> Mise en place de test unitaire pour pouvoir consolider le code par la suite.
 6. *Déploiement*  
+-> Utilisation de l'application par plusieurs personnes pour pouvoir avoir des retours sur des bugs/fonctionnalités à corriger/améliorer. 
 7. *Maintenance*  
+-> Modifications et ajouts de fonctionnalités sur bases de retours des autres ayant testés l'application.
 8. *Évaluation*
 
 ---
